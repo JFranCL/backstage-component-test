@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: bet365-scrapping-service
+  description: Steal quotas from a not famous gambling portal
+spec:
+  type: service
+  lifecycle: production
+  owner: lipochatis-team 
